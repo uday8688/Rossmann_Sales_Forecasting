@@ -72,7 +72,7 @@ The MAE and RMSPE error measurements were used to calculate the model’s overal
 
 ## Limitations:
  * Handling large amounts of sales data (10,17,209 observations on 13 variables) was challenging due to high latency in model execution.
- * Around 180 stores were closed for 6 months. Unable to fill the gap of sales for those stores. 
+ * Around 180 stores were closed for 6 months. Unable to fill the gap of sales for those stores.
  * Prediction of sales for individual stores(out of 1115) and most stores have different patterns of sales. A single model cannot justify all stores.  
 
 ## Conclusion:
